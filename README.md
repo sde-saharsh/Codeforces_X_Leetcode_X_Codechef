@@ -38,6 +38,7 @@ Hello
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1765-map-of-highest-peak](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1765-map-of-highest-peak) |
 | [2029-stone-game-ix](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2029-stone-game-ix) |
+| [2104-sum-of-subarray-ranges](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2104-sum-of-subarray-ranges) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sorting
 |  |
@@ -153,6 +154,7 @@ Hello
 |  |
 | ------- |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [2104-sum-of-subarray-ranges](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2104-sum-of-subarray-ranges) |
 ## Enumeration
 |  |
 | ------- |
@@ -189,4 +191,8 @@ Hello
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0062-unique-paths) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
