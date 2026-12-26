@@ -40,6 +40,7 @@ Hello
 | [2029-stone-game-ix](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2029-stone-game-ix) |
 | [2104-sum-of-subarray-ranges](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2104-sum-of-subarray-ranges) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -48,6 +49,7 @@ Hello
 | [1329-sort-the-matrix-diagonally](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1329-sort-the-matrix-diagonally) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -65,6 +67,7 @@ Hello
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -200,4 +203,8 @@ Hello
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2104-sum-of-subarray-ranges) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
