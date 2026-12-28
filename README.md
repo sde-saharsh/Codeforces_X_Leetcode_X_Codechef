@@ -41,6 +41,7 @@ Hello
 | [2104-sum-of-subarray-ranges](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2104-sum-of-subarray-ranges) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3842-toggle-light-bulbs](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
@@ -88,6 +89,7 @@ Hello
 |  |
 | ------- |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
