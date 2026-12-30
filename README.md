@@ -38,6 +38,7 @@ Hello
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1765-map-of-highest-peak](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1765-map-of-highest-peak) |
 | [2029-stone-game-ix](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2104-sum-of-subarray-ranges) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3842-toggle-light-bulbs](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3842-toggle-light-bulbs) |
@@ -66,6 +67,7 @@ Hello
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0036-valid-sudoku) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3842-toggle-light-bulbs](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3842-toggle-light-bulbs) |
@@ -76,6 +78,7 @@ Hello
 | [0131-palindrome-partitioning](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0131-palindrome-partitioning) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -180,6 +183,7 @@ Hello
 |  |
 | ------- |
 | [2029-stone-game-ix](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Game Theory
 |  |
