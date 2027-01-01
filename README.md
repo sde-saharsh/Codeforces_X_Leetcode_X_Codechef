@@ -30,6 +30,7 @@ Hello
 | [0036-valid-sudoku](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0036-valid-sudoku) |
 | [0078-subsets](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0090-subsets-ii) |
+| [0152-maximum-product-subarray](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0169-majority-element) |
 | [0216-combination-sum-iii](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0216-combination-sum-iii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0628-maximum-product-of-three-numbers) |
@@ -90,6 +91,7 @@ Hello
 | ------- |
 | [0062-unique-paths](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0062-unique-paths) |
 | [0131-palindrome-partitioning](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0131-palindrome-partitioning) |
+| [0152-maximum-product-subarray](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0152-maximum-product-subarray) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Prefix Sum
 |  |
