@@ -225,4 +225,12 @@ Hello
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
