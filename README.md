@@ -30,6 +30,7 @@ Hello
 | [0036-valid-sudoku](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0036-valid-sudoku) |
 | [0078-subsets](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0090-subsets-ii) |
+| [0169-majority-element](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0169-majority-element) |
 | [0216-combination-sum-iii](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0216-combination-sum-iii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0628-maximum-product-of-three-numbers) |
 | [0641-design-circular-deque](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0641-design-circular-deque) |
@@ -46,6 +47,7 @@ Hello
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0169-majority-element) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1288-remove-covered-intervals) |
 | [1329-sort-the-matrix-diagonally](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1329-sort-the-matrix-diagonally) |
@@ -66,6 +68,7 @@ Hello
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0036-valid-sudoku) |
+| [0169-majority-element](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0169-majority-element) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -182,6 +185,7 @@ Hello
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0169-majority-element) |
 | [2029-stone-game-ix](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -213,4 +217,12 @@ Hello
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3842-toggle-light-bulbs) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
