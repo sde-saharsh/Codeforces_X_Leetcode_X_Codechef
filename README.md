@@ -70,6 +70,7 @@ Hello
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0036-valid-sudoku) |
 | [0169-majority-element](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0169-majority-element) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -81,6 +82,7 @@ Hello
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0131-palindrome-partitioning](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/0131-palindrome-partitioning) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/sde-saharsh/Codeforces_X_Leetcode_X_Codechef/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
